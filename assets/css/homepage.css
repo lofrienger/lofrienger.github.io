@@ -66,6 +66,10 @@ ul {padding-left:1.3em;margin:6px 0}
 .job h3 {margin:0;color:var(--ink);font-size:15.5px}
 .job p,.job ul {margin:4px 0}
 .muted {color:var(--muted);font-size:13px}
+.pub-view {margin-top:10px;max-height:940px;overflow-y:auto;padding:4px 16px 8px;border:1px solid var(--rule);border-radius:10px;background:var(--panel);scrollbar-width:thin;scrollbar-color:var(--rule) transparent}
+.pub-view::-webkit-scrollbar {width:6px}
+.pub-view::-webkit-scrollbar-thumb {background:var(--rule);border-radius:999px}
+.pub-view::-webkit-scrollbar-thumb:hover {background:var(--muted)}
 .pub-view[hidden] {display:none}
 .paper-box {display:grid;grid-template-columns:208px minmax(0,1fr);gap:20px;padding:16px 0;border-bottom:1px solid var(--rule)}
 .paper-box-image > div {position:relative}
