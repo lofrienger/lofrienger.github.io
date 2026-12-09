@@ -82,7 +82,8 @@ ul {padding-left:1.3em;margin:6px 0}
 .paper-authors .me {color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:2px}
 .paper-venue {margin:0 0 6px;font-size:13.5px;line-height:1.45;color:var(--ink);font-style:italic;display:flex;flex-wrap:wrap;align-items:center;gap:6px}
 .paper-tldr {margin:0 0 8px;font-size:13px;line-height:1.52;color:var(--body)}
-.paper-tldr strong {color:var(--accent);font-weight:700;margin-right:4px}
+.paper-tldr strong {color:var(--ink);font-weight:700}
+.paper-tldr strong:first-child {color:var(--accent);margin-right:4px}
 .venue-badge {font-style:normal;font-size:11.5px;font-weight:650;padding:1px 7px;border-radius:999px;background:var(--soft);color:var(--accent);border:1px solid var(--rule);white-space:nowrap}
 .venue-badge-oral {background:var(--oral-bg);color:var(--oral-ink);border-color:var(--oral-rule)}
 .paper-links {margin:0;display:inline-flex;flex-wrap:wrap;gap:6px}
