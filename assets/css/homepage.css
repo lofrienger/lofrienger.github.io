@@ -92,6 +92,7 @@ ul {padding-left:1.3em;margin:6px 0}
 .all-pub-item:last-child {border-bottom:none}
 .all-pub-title {font-size:14.5px;font-weight:650;line-height:1.42;color:var(--ink);margin-bottom:3px}
 .all-pub-meta {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;margin-top:4px}
+.all-pub-meta .paper-links {margin-left:auto}
 .all-pub-venue {font-size:13px;font-style:italic;color:var(--ink);display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px}
 footer {display:flex;justify-content:space-between;border-top:1px solid var(--rule);padding:15px 0 30px;color:var(--muted);font-size:13px}
 @media (max-width:650px) {
