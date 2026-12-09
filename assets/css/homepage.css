@@ -52,7 +52,7 @@ p {margin:0 0 10px}
 .open-note {margin:12px 0 0;padding:8px 13px;border-left:3px solid var(--accent);background:var(--soft);border-radius:0 8px 8px 0;font-size:14px;color:var(--ink)}
 ul {padding-left:1.3em;margin:6px 0}
 .misc-list li + li {margin-top:8px}
-.news-box {max-height:225px;overflow-y:auto;padding:10px 14px;border:1px solid var(--rule);border-radius:10px;background:var(--panel);scrollbar-width:thin;scrollbar-color:var(--rule) transparent}
+.news-box {max-height:285px;overflow-y:auto;padding:10px 14px;border:1px solid var(--rule);border-radius:10px;background:var(--panel);scrollbar-width:thin;scrollbar-color:var(--rule) transparent}
 .news-box::-webkit-scrollbar {width:6px}
 .news-box::-webkit-scrollbar-thumb {background:var(--rule);border-radius:999px}
 .news-box::-webkit-scrollbar-thumb:hover {background:var(--muted)}
