@@ -12,12 +12,37 @@ theme.addEventListener("click", () => {
   setTheme(dark);
   try { localStorage.setItem("an-wang-preview-theme", dark ? "dark" : "light"); } catch {}
 });
+
 const filters = [...document.querySelectorAll("[data-filter]")];
-for (const button of filters) {
-  button.addEventListener("click", () => {
-    for (const filter of filters) filter.setAttribute("aria-pressed", String(button === filter));
-    for (const group of document.querySelectorAll("[data-group]")) {
-      group.hidden = button.dataset.filter !== "all" && group.dataset.group !== button.dataset.filter;
+const groups = [...document.querySelectorAll("[data-group]")];
+
+function applyFilter(mode) {
+  for (const button of filters) {
+    button.setAttribute("aria-pressed", String(button.dataset.filter === mode));
+  }
+  for (const group of groups) {
+    const cards = [...group.querySelectorAll(".paper-box")];
+    if (mode === "selected") {
+      let visibleCount = 0;
+      for (const card of cards) {
+        const show = card.dataset.selected === "true";
+        card.hidden = !show;
+        if (show) visibleCount++;
+      }
+      group.hidden = visibleCount === 0;
+    } else if (mode === "all") {
+      group.hidden = false;
+      for (const card of cards) card.hidden = false;
+    } else {
+      const match = group.dataset.group === mode;
+      group.hidden = !match;
+      for (const card of cards) card.hidden = !match;
     }
-  });
+  }
 }
+
+for (const button of filters) {
+  button.addEventListener("click", () => applyFilter(button.dataset.filter));
+}
+
+applyFilter("selected");
