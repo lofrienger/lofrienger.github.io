@@ -28,7 +28,7 @@ button {font:inherit;cursor:pointer}
 nav {display:flex;gap:20px;margin-right:auto}
 nav a {font-size:14px;color:var(--body)}
 nav a:hover {color:var(--accent)}
-.theme,.filters button {color:var(--body);background:var(--panel);border:1px solid var(--rule);border-radius:7px;padding:4px 11px;font-size:13px;transition:background .15s,border-color .15s,color .15s}
+.theme,.filters button {color:var(--body);background:var(--panel);border:1px solid var(--rule);border-radius:7px;padding:4px 12px;font-size:13px;transition:background .15s,border-color .15s,color .15s}
 .theme:hover,.filters button:hover {border-color:var(--accent);color:var(--accent)}
 .theme[aria-pressed=true], .filters button[aria-pressed=true] {color:var(--accent);background:var(--soft);border-color:var(--accent);font-weight:600}
 .hero {display:grid;grid-template-columns:minmax(0,1fr) 176px;gap:35px;align-items:center;padding:52px 0 32px;scroll-margin-top:70px}
@@ -62,21 +62,29 @@ details summary {cursor:pointer;color:var(--accent);font-weight:600;width:max-co
 .job h3 {margin:0;color:var(--ink);font-size:15.5px}
 .job p,.job ul {margin:4px 0}
 .muted {color:var(--muted);font-size:13px}
-.group-title {margin:20px 0 4px;color:var(--accent);font-size:12.5px;font-weight:750;letter-spacing:.08em;text-transform:uppercase}
+.pub-view[hidden] {display:none}
 .paper-box {display:grid;grid-template-columns:208px minmax(0,1fr);gap:20px;padding:16px 0;border-bottom:1px solid var(--rule)}
-.paper-box[hidden], .paper-group[hidden] {display:none}
 .paper-box-image > div {position:relative}
 .paper-box-image img {width:100%;height:132px;object-fit:contain;display:block;padding:5px;border:1px solid var(--rule);border-radius:8px;background:var(--fig);transition:border-color .15s}
 .paper-box:hover .paper-box-image img {border-color:var(--accent)}
 .paper-box h4 {margin:0 0 5px;font-size:15.5px;line-height:1.4;color:var(--ink)}
 .paper-authors {margin:0 0 5px;font-size:13px;line-height:1.5;color:var(--muted)}
-.paper-authors strong {color:var(--ink)}
-.paper-venue {margin:0 0 7px;font-size:13.5px;line-height:1.45;color:var(--ink);font-style:italic;display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.paper-authors .me {color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.paper-venue {margin:0 0 6px;font-size:13.5px;line-height:1.45;color:var(--ink);font-style:italic;display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.paper-tldr {margin:0 0 8px;font-size:13px;line-height:1.52;color:var(--body)}
+.paper-tldr strong {color:var(--accent);font-weight:700;margin-right:4px}
 .venue-badge {font-style:normal;font-size:11.5px;font-weight:650;padding:1px 7px;border-radius:999px;background:var(--soft);color:var(--accent);border:1px solid var(--rule);white-space:nowrap}
 .venue-badge-oral {background:var(--oral-bg);color:var(--oral-ink);border-color:var(--oral-rule)}
-.paper-links {margin:0;display:flex;flex-wrap:wrap;gap:6px}
+.paper-links {margin:0;display:inline-flex;flex-wrap:wrap;gap:6px}
 .paper-links a {display:inline-flex;align-items:center;padding:2px 9px;font-size:12px;font-weight:600;border:1px solid var(--rule);border-radius:6px;background:var(--panel);color:var(--accent);transition:background .15s,border-color .15s}
 .paper-links a:hover {background:var(--soft);border-color:var(--accent)}
+.year-title {margin:20px 0 6px;color:var(--accent);font-size:14px;font-weight:750;letter-spacing:.04em;border-bottom:1px dashed var(--rule);padding-bottom:3px}
+.all-pub-list {list-style:none;padding:0;margin:0}
+.all-pub-item {padding:10px 0;border-bottom:1px solid var(--rule)}
+.all-pub-item:last-child {border-bottom:none}
+.all-pub-title {font-size:14.5px;font-weight:650;line-height:1.42;color:var(--ink);margin-bottom:3px}
+.all-pub-meta {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;margin-top:4px}
+.all-pub-venue {font-size:13px;font-style:italic;color:var(--ink);display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px}
 footer {display:flex;justify-content:space-between;border-top:1px solid var(--rule);padding:15px 0 30px;color:var(--muted);font-size:13px}
 @media (max-width:650px) {
   .frame {width:calc(100% - 32px)}

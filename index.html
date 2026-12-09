@@ -6,8 +6,8 @@
   <meta name="description" content="An Wang's research homepage">
   <title>An Wang</title>
   <link rel="icon" type="image/png" sizes="64x64" href="images/an-wang-favicon.png">
-  <link rel="stylesheet" href="assets/css/homepage.css?v=20261209">
-  <script src="assets/js/homepage.js?v=20261209" defer></script>
+  <link rel="stylesheet" href="assets/css/homepage.css?v=20261209b">
+  <script src="assets/js/homepage.js?v=20261209b" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -67,166 +67,358 @@
 </details>
 </section>
 
-<!-- PUBLICATIONS — add new cards to the appropriate topic group. -->
-<section id="publications" aria-labelledby="publications-heading"><span class="legacy-anchor" id="-publications" aria-hidden="true"></span><span class="legacy-anchor" id="conference-papers" aria-hidden="true"></span><span class="legacy-anchor" id="journal-papers" aria-hidden="true"></span><span class="legacy-anchor" id="book-chapter" aria-hidden="true"></span>
-<div class="section-head"><h2 id="publications-heading">Publications</h2><a href="https://scholar.google.com.hk/citations?user=NYWnE6QAAAAJ&amp;hl">Full list (40+ papers) ↗</a></div>
-<p class="muted">* Equal contribution / first author · † Corresponding author</p>
-<div class="filters" role="group" aria-label="Filter publications"><button type="button" data-filter="selected" aria-pressed="true">Selected (8)</button><button type="button" data-filter="all" aria-pressed="false">All (15)</button><button type="button" data-filter="world-models" aria-pressed="false">World Models</button><button type="button" data-filter="surgical-vision" aria-pressed="false">Surgical Vision</button><button type="button" data-filter="segmentation" aria-pressed="false">Medical Image Segmentation</button></div>
+<!-- PUBLICATIONS -->
+<section id="publications" aria-labelledby="publications-heading"><span class="legacy-anchor" id="-publications" aria-hidden="true"></span><span class="legacy-anchor" id="conference-papers" aria-hidden="true"></span><span class="legacy-anchor" id="journal-papers" aria-hidden="true"></span><span class="legacy-anchor" id="book-chapter" aria-hidden="true"></span><span class="legacy-anchor" id="preprints" aria-hidden="true"></span>
+<div class="section-head"><h2 id="publications-heading">Publications</h2><a href="https://scholar.google.com.hk/citations?user=NYWnE6QAAAAJ&amp;hl">Google Scholar ↗</a></div>
+<p class="muted">* Equal contribution (marked on co-first-authored papers) · † Corresponding author</p>
+<div class="filters" role="group" aria-label="Filter publications"><button type="button" data-filter="selected" aria-pressed="true">Selected (8)</button><button type="button" data-filter="all" aria-pressed="false">All (48)</button></div>
 
-<div class="paper-group" id="world-models" data-group="world-models"><span class="legacy-anchor" id="preprints" aria-hidden="true"></span><h3 class="group-title">World Models &amp; Agent Evaluation</h3>
+<div id="pub-selected" class="pub-view" data-view="selected">
 <div class="paper-box">
-  <div class="paper-box-image"><div><img src="images/kinestate-swam.webp" alt="KineState-SWAM overview comparing world modeling approaches and showing a persistent interaction state" loading="lazy" decoding="async"></div></div>
-  <div class="paper-box-text">
-    <h4>KineState-SWAM: A Surgical World Action Model with Explicit Kinematics and Causal Interaction Dynamics</h4>
-    <p class="paper-authors">Rulin Zhou, Yujie Ma, Rui Tang, Qiujie Song, Wanhao Liu, Guoheng Ma, Liangjing Shao, <strong>An Wang</strong>, Hongliang Ren</p>
-    <p class="paper-venue">Preprint, 2026</p>
-    <p class="paper-links"><a href="https://arxiv.org/abs/2611.28871">arXiv</a><a href="https://arxiv.org/pdf/2611.28871">PDF</a></p>
-  </div>
-</div>
-
-<div class="paper-box" data-selected="true">
-  <div class="paper-box-image"><div><img src="images/dao-jing.webp" alt="DAO and JING overview: shared world state and interactive first-person audiovisual generation" loading="lazy" decoding="async"></div></div>
-  <div class="paper-box-text">
-    <h4>Generative World Simulation with DAO and JING</h4>
-    <p class="paper-authors"><strong>XGEN Team</strong></p>
-    <p class="paper-venue">Technical Report, 2026 <span class="venue-badge">World Simulation</span></p>
-    <p class="paper-links"><a href="https://arxiv.org/abs/2610.19726">arXiv</a><a href="https://arxiv.org/pdf/2610.19726">PDF</a><a href="https://xgenlabs.ai/research/generative-world-simulation">Project</a></p>
-  </div>
-</div>
-
-<div class="paper-box" data-selected="true">
-  <div class="paper-box-image"><div><img src="images/dual-exam.webp" alt="Dual Exam framework showing four evaluation domains and controlled evaluation of multimodal agents and world models" loading="lazy" decoding="async"></div></div>
-  <div class="paper-box-text">
-    <h4>Dual Exam: Controlled Evaluation of Multimodal Agents and World Models</h4>
-    <p class="paper-authors"><strong>XGEN Team</strong></p>
-    <p class="paper-venue">Technical Report, 2026 <span class="venue-badge">Agent &amp; World Model Eval</span></p>
-    <p class="paper-links"><a href="https://arxiv.org/abs/2610.31066">arXiv</a><a href="https://arxiv.org/pdf/2610.31066">PDF</a><a href="https://xgenlabs.ai/research/dual-exam/">Project</a></p>
-  </div>
-</div>
-</div>
-
-<div class="paper-group" id="surgical-vision" data-group="surgical-vision"><h3 class="group-title">Surgical Vision &amp; Video Understanding</h3>
-<div class="paper-box" data-selected="true">
-  <div class="paper-box-image"><div><img src="images/surgmotion.webp" alt="SurgMotion overview showing the surgical video dataset, video-native pretraining, and downstream tasks" loading="lazy" decoding="async"></div></div>
-  <div class="paper-box-text">
-    <h4>SurgMotion: A Video-Native Foundation Model for Universal Understanding of Surgical Videos</h4>
-    <p class="paper-authors">Jinlin Wu, Felix Holm, Chuxi Chen, <strong>An Wang</strong>, Yaxin Hu, Xiaofan Ye, Zelin Zang, Miao Xu, Lihua Zhou, Huarui Wu, Huai Liao, Danny T. M. Chan, Ming Feng, Wai S. Poon, Hongliang Ren, Dong Yi, Nassir Navab, Gaofeng Meng, Jiebo Luo, Hongbin Liu, Zhen Lei</p>
-    <p class="paper-venue">Preprint, 2026 <span class="venue-badge">Video Foundation Model</span></p>
-    <p class="paper-links"><a href="https://arxiv.org/abs/2602.05638">arXiv</a><a href="https://arxiv.org/pdf/2602.05638">PDF</a><a href="https://surgmotion.cares-copilot.com">Project</a></p>
-  </div>
-</div>
-
-<div class="paper-box" data-selected="true">
   <div class="paper-box-image"><div><img src="images/AAAI-2026.jpg" alt="VL-SurgPT vision-language surgical point tracking overview"></div></div>
   <div class="paper-box-text">
     <h4>Bridging Vision and Language for Robust Context-Aware Surgical Point Tracking: The VL-SurgPT Dataset and Benchmark</h4>
-    <p class="paper-authors">Rulin Zhou*, Wenlong He*, <strong>An Wang*</strong>, Jianhang Zhang, Xuanhui Zeng, Xi Zhang, Chaowei Zhu, Haijun Hu†, Hongliang Ren†</p>
+    <p class="paper-authors">Rulin Zhou*, Wenlong He*, <strong class="me">An Wang*</strong>, Jianhang Zhang, Xuanhui Zeng, Xi Zhang, Chaowei Zhu, Haijun Hu†, Hongliang Ren†</p>
     <p class="paper-venue">The Fortieth AAAI Conference on Artificial Intelligence (AAAI 2026) <span class="venue-badge venue-badge-oral">Oral</span></p>
+    <p class="paper-tldr"><strong>TL;DR:</strong> Introduces a 908-video, 17,171-point vision-language surgical tracking benchmark and context-aware tracker that leverages point semantics and visibility states under severe occlusion and tissue deformation.</p>
     <p class="paper-links"><a href="https://arxiv.org/abs/2511.12026">arXiv</a><a href="https://lofrienger.github.io/renlab-project-homepages/VL-SurgPT-AAAI/">Project</a></p>
   </div>
 </div>
 
-<div class="paper-box" data-selected="true">
+<div class="paper-box">
   <div class="paper-box-image"><div><img src="images/endo-ttap.webp" alt="Endo-TTAP framework with hybrid supervision, multi-facet guided attention, and pseudo-label generation" loading="lazy" decoding="async"></div></div>
   <div class="paper-box-text">
-    <h4>Endo-TTAP: Robust Endoscopic Tissue Tracking via Multi-Facet Guided Attention and Hybrid Flow-point Supervision</h4>
-    <p class="paper-authors">Rulin Zhou*, Wenlong He*, <strong>An Wang*</strong>, Qiqi Yao, Haijun Hu, Jiankun Wang, Xi Zhang, and Hongliang Ren†</p>
+    <h4>Endo-TTAP: Robust Endoscopic Tissue Tracking via Multi-Facet Guided Attention and Hybrid Flow-Point Supervision</h4>
+    <p class="paper-authors">Rulin Zhou*, Wenlong He*, <strong class="me">An Wang*</strong>, Qiqi Yao, Haijun Hu, Jiankun Wang, Xi Zhang, Hongliang Ren†</p>
     <p class="paper-venue">IEEE Transactions on Medical Imaging (IEEE TMI), 2026 <span class="venue-badge">IF: 12.4</span></p>
+    <p class="paper-tldr"><strong>TL;DR:</strong> Fuses optical flow, semantic-motion guided attention, point priors, pseudo-trajectories, and uncertainty estimation with hybrid supervision for long-horizon endoscopic tissue tracking.</p>
     <p class="paper-links"><a href="https://arxiv.org/abs/2503.22394">arXiv</a><a href="https://lofrienger.github.io/renlab-project-homepages/Endo_TTAP/">Project</a></p>
   </div>
 </div>
 
-<div class="paper-box" data-selected="true">
+<div class="paper-box">
   <div class="paper-box-image"><div><img src="images/endocontrolmag.png" alt="EndoControlMag endoscopic vascular motion magnification overview"></div></div>
   <div class="paper-box-text">
-    <h4>EndoControlMag: Robust Endoscopic Vascular Motion Magnification with Periodic Reference Resetting and Hierarchical Tissue-aware Dual-Mask Control</h4>
-    <p class="paper-authors"><strong>An Wang*</strong>, Rulin Zhou*, Mengya Xu*, Yiru Ye, Longfei Gou, Yiting Chang, Hao Chen, Chwee Ming Lim, Jiankun Wang, Hongliang Ren†</p>
+    <h4>EndoControlMag: Robust Endoscopic Vascular Motion Magnification with Periodic Reference Resetting and Hierarchical Tissue-Aware Dual-Mask Control</h4>
+    <p class="paper-authors"><strong class="me">An Wang*</strong>, Rulin Zhou*, Mengya Xu*, Yiru Ye, Longfei Gou, Yiting Chang, Hao Chen, Chwee Ming Lim, Jiankun Wang, Hongliang Ren†</p>
     <p class="paper-venue">Advanced Engineering Informatics (AdvEI), 2026 <span class="venue-badge">IF: 11.5</span></p>
+    <p class="paper-tldr"><strong>TL;DR:</strong> Proposes a training-free endoscopic vascular motion magnification framework with periodic reference resetting and hierarchical tissue-aware dual-mask control to suppress long-sequence drift.</p>
     <p class="paper-links"><a href="https://arxiv.org/abs/2507.15292v4">arXiv</a><a href="https://lofrienger.github.io/renlab-project-homepages/EndoControlMag/">Project</a></p>
   </div>
 </div>
 
 <div class="paper-box">
-  <div class="paper-box-image"><div><img src="images/bleedorigin.webp" alt="BleedOrigin dual-stage framework for bleeding onset detection and source tracking" loading="lazy" decoding="async"></div></div>
-  <div class="paper-box-text">
-    <h4>BleedOrigin: Dynamic Bleeding Source Localization in Endoscopic Submucosal Dissection via Dual-Stage Detection and Tracking</h4>
-    <p class="paper-authors">Mengya Xu*, Rulin Zhou*, <strong>An Wang*</strong>, Chaoyang Lyu, Zhen Li, Ning Zhong, Hongliang Ren</p>
-    <p class="paper-venue">Preprint, 2025</p>
-    <p class="paper-links"><a href="https://arxiv.org/abs/2507.15094">arXiv</a><a href="https://lofrienger.github.io/renlab-project-homepages/ESD_BleedOrigin/">Project</a></p>
-  </div>
-</div>
-
-<div class="paper-box">
-  <div class="paper-box-image"><div><img src="images/endodepth-benchmark.webp" alt="Effect of image corruptions on endoscopic depth estimation" loading="lazy" decoding="async"></div></div>
-  <div class="paper-box-text">
-    <h4>Benchmarking Robustness of Endoscopic Depth Estimation with Synthetically Corrupted Data</h4>
-    <p class="paper-authors"><strong>An Wang*</strong>, Haochen Yin, Beilei Cui, Mengya Xu, and Hongliang Ren†</p>
-    <p class="paper-venue">MICCAI 2024 SASHIMI Workshop</p>
-    <p class="paper-links"><a href="https://arxiv.org/abs/2409.16063">arXiv</a><a href="https://link.springer.com/chapter/10.1007/978-3-031-73281-2_5">Springer</a><a href="https://github.com/lofrienger/EndoDepthBenchmark">Code</a></p>
-  </div>
-</div>
-</div>
-
-<div class="paper-group" id="segmentation" data-group="segmentation"><h3 class="group-title">Medical Image Segmentation</h3>
-<div class="paper-box" data-selected="true">
   <div class="paper-box-image"><div><img src="images/miccai2023.png" alt="S2ME scribble-supervised polyp segmentation overview"></div></div>
   <div class="paper-box-text">
     <h4>S<sup>2</sup>ME: Spatial-Spectral Mutual Teaching and Ensemble Learning for Scribble-Supervised Polyp Segmentation</h4>
-    <p class="paper-authors"><strong>An Wang*</strong>, Mengya Xu, Yang Zhang, Mobarakol Islam, and Hongliang Ren†</p>
+    <p class="paper-authors"><strong class="me">An Wang</strong>, Mengya Xu, Yang Zhang, Mobarakol Islam, Hongliang Ren†</p>
     <p class="paper-venue">MICCAI 2023 <span class="venue-badge venue-badge-oral">Early Accept · Top 14%</span></p>
+    <p class="paper-tldr"><strong>TL;DR:</strong> Combines spatial-spectral mutual teaching with ensemble learning to extract reliable dense supervision from sparse scribble annotations for robust polyp segmentation.</p>
     <p class="paper-links"><a href="https://arxiv.org/abs/2306.00451">arXiv</a><a href="https://github.com/lofrienger/S2ME">Code</a><a href="https://drive.google.com/file/d/1vgqNK3Q1L7yWhPzLO0Mg2N21v6FCzUwF/view?usp=sharing">Poster</a><a href="https://drive.google.com/file/d/1coswqbqErDNZ2RWcFITbqdF1eTMSwj_Z/view?usp=sharing">Video</a><a href="https://drive.google.com/file/d/1SReVhwta4P1MWU-R_1T3PVb4mECs76KF/view?usp=sharing">Slides</a></p>
   </div>
 </div>
 
 <div class="paper-box">
-  <div class="paper-box-image"><div><img src="images/pedsemiseg.png" alt="PedSemiSeg pedagogy-inspired semi-supervised polyp segmentation"></div></div>
-  <div class="paper-box-text">
-    <h4>PedSemiSeg: Pedagogy-Inspired Semi-Supervised Polyp Segmentation</h4>
-    <p class="paper-authors"><strong>An Wang</strong>, Haoyu Ma, Long Bai, Yanan Wu, Mengya Xu, Yang Zhang, Mobarakol Islam, Hongliang Ren†</p>
-    <p class="paper-venue">Computerized Medical Imaging and Graphics (CMIG), 2025 <span class="venue-badge">IF: 5.5</span></p>
-    <p class="paper-links"><a href="https://doi.org/10.1016/j.compmedimag.2025.102591">Paper</a><a href="https://github.com/lofrienger/PedSemiSeg">Code</a></p>
-  </div>
-</div>
-
-<div class="paper-box" data-selected="true">
   <div class="paper-box-image"><div><img src="images/curri-afda.png" alt="Curri-AFDA Fourier domain adaptation overview"></div></div>
   <div class="paper-box-text">
     <h4>Curriculum-Based Augmented Fourier Domain Adaptation for Robust Medical Image Segmentation</h4>
-    <p class="paper-authors"><strong>An Wang*</strong>, Mobarakol Islam*, Mengya Xu*, and Hongliang Ren†</p>
+    <p class="paper-authors"><strong class="me">An Wang*</strong>, Mobarakol Islam*, Mengya Xu*, Hongliang Ren†</p>
     <p class="paper-venue">IEEE Transactions on Automation Science and Engineering (IEEE T-ASE), 2023 <span class="venue-badge">IF: 7.9</span></p>
+    <p class="paper-tldr"><strong>TL;DR:</strong> Introduces curriculum-based augmented Fourier domain adaptation that progressively exchanges spectral amplitudes from easy to hard, improving medical segmentation generalization under domain shifts.</p>
     <p class="paper-links"><a href="https://arxiv.org/abs/2306.03511">arXiv</a><a href="https://ieeexplore.ieee.org/document/10190316">IEEE</a><a href="https://github.com/lofrienger/Curri-AFDA">Code</a></p>
   </div>
 </div>
 
 <div class="paper-box">
-  <div class="paper-box-image"><div><img src="images/iros2023.png" alt="One-to-Many synthesis for surgical instrument segmentation"></div></div>
+  <div class="paper-box-image"><div><img src="images/dao-jing.webp" alt="DAO and JING overview: shared world state and interactive first-person audiovisual generation" loading="lazy" decoding="async"></div></div>
   <div class="paper-box-text">
-    <h4>Generalizing Surgical Instruments Segmentation to Unseen Domains with One-to-Many Synthesis</h4>
-    <p class="paper-authors"><strong>An Wang*</strong>, Mobarakol Islam*, Mengya Xu, and Hongliang Ren†</p>
-    <p class="paper-venue">IEEE/RSJ IROS 2023</p>
-    <p class="paper-links"><a href="https://arxiv.org/abs/2306.16285">arXiv</a><a href="https://github.com/lofrienger/OneToMany_ToolSynSeg">Code</a><a href="https://drive.google.com/file/d/1sa4lG37_aVikBoxduQEuBpvaibr7dgMg/view?usp=sharing">Poster</a><a href="https://drive.google.com/file/d/1RxS6Eo_LQe-zxzNh1g8UdYa4HbTBKgR5/view?usp=sharing">Video</a><a href="https://drive.google.com/file/d/1KsgfVg0dsiZJXWr3NtdwKk74cakWB02v/view?usp=sharing">Slides</a></p>
+    <h4>Generative World Simulation with DAO and JING</h4>
+    <p class="paper-authors">XGEN Team</p>
+    <p class="paper-venue">Technical Report, 2026 <span class="venue-badge">World Simulation</span></p>
+    <p class="paper-tldr"><strong>TL;DR:</strong> Pairs a persistent, updatable shared world state (DAO) with controllable audiovisual generation (JING) for interactive first-person world simulation.</p>
+    <p class="paper-links"><a href="https://arxiv.org/abs/2610.19726">arXiv</a><a href="https://arxiv.org/pdf/2610.19726">PDF</a><a href="https://xgenlabs.ai/research/generative-world-simulation">Project</a></p>
   </div>
 </div>
 
 <div class="paper-box">
-  <div class="paper-box-image"><div><img src="images/miccai2022.png" alt="Background image surgical instrument segmentation"></div></div>
+  <div class="paper-box-image"><div><img src="images/dual-exam.webp" alt="Dual Exam framework showing four evaluation domains and controlled evaluation of multimodal agents and world models" loading="lazy" decoding="async"></div></div>
   <div class="paper-box-text">
-    <h4>Rethinking Surgical Instrument Segmentation: A Background Image Can Be All You Need</h4>
-    <p class="paper-authors"><strong>An Wang*</strong>, Mobarakol Islam*, Mengya Xu, and Hongliang Ren†</p>
-    <p class="paper-venue">MICCAI 2022</p>
-    <p class="paper-links"><a href="https://arxiv.org/abs/2206.11804">arXiv</a><a href="https://link.springer.com/chapter/10.1007/978-3-031-16449-1_34">Springer</a><a href="https://github.com/lofrienger/Single_SurgicalScene_For_Segmentation">Code</a><a href="https://drive.google.com/file/d/17ihJ-71i4q0JhyS9NXMumwF8zcv12MDQ/view?usp=sharing">Slides</a><a href="https://drive.google.com/file/d/1QRT_dCqWHWtVmCNoOISBCd7PM6EpQ9gs/view?usp=sharing">Poster</a><a href="https://drive.google.com/file/d/1N-RjGmJg1BIGrbxtASwoULtFQ76ZPU2S/view?usp=sharing">Video</a></p>
+    <h4>Dual Exam: Controlled Evaluation of Multimodal Agents and World Models</h4>
+    <p class="paper-authors">XGEN Team</p>
+    <p class="paper-venue">Technical Report, 2026 <span class="venue-badge">Agent &amp; World Model Eval</span></p>
+    <p class="paper-tldr"><strong>TL;DR:</strong> Establishes a 4-domain controlled evaluation benchmark (1,088 agent samples and 400 world-model cases) that orthogonally decouples agent decision-making from world-model dynamics.</p>
+    <p class="paper-links"><a href="https://arxiv.org/abs/2610.31066">arXiv</a><a href="https://arxiv.org/pdf/2610.31066">PDF</a><a href="https://xgenlabs.ai/research/dual-exam/">Project</a></p>
   </div>
 </div>
 
 <div class="paper-box">
-  <div class="paper-box-image"><div><img src="images/medagi.png" alt="SAM Meets Robotic Surgery empirical study"></div></div>
+  <div class="paper-box-image"><div><img src="images/surgmotion.webp" alt="SurgMotion overview showing the surgical video dataset, video-native pretraining, and downstream tasks" loading="lazy" decoding="async"></div></div>
   <div class="paper-box-text">
-    <h4>SAM Meets Robotic Surgery: An Empirical Study on Generalization, Robustness and Adaptation</h4>
-    <p class="paper-authors"><strong>An Wang*</strong>, Mobarakol Islam*, Mengya Xu, Yang Zhang, and Hongliang Ren†</p>
-    <p class="paper-venue">MICCAI 2023 MedAGI Workshop <span class="venue-badge venue-badge-oral">Oral</span></p>
-    <p class="paper-links"><a href="https://arxiv.org/abs/2308.07156">arXiv</a><a href="https://drive.google.com/file/d/1ZemCaFwFIJzV-_LXYf9uMZz9W8TE2bp3/view?usp=sharing">Poster</a><a href="https://drive.google.com/file/d/1kWFa162kgfvEGGvGUOsvKK7BY9eeN691/view?usp=sharing">Slides</a></p>
+    <h4>SurgMotion: A Video-Native Foundation Model for Universal Understanding of Surgical Videos</h4>
+    <p class="paper-authors">Jinlin Wu, Felix Holm, Chuxi Chen, <strong class="me">An Wang</strong>, Yaxin Hu, Xiaofan Ye, Zelin Zang, Miao Xu, Lihua Zhou, Huarui Wu, Huai Liao, Danny T. M. Chan, Ming Feng, Wai S. Poon, Hongliang Ren, Dong Yi, Nassir Navab, Gaofeng Meng, Jiebo Luo, Hongbin Liu, Zhen Lei</p>
+    <p class="paper-venue">Preprint, 2026 <span class="venue-badge">Video Foundation Model</span></p>
+    <p class="paper-tldr"><strong>TL;DR:</strong> Pretrains a V-JEPA video-native foundation model on 3,658 hours of multi-source surgical videos across 50 datasets for universal surgical scene understanding.</p>
+    <p class="paper-links"><a href="https://arxiv.org/abs/2602.05638">arXiv</a><a href="https://arxiv.org/pdf/2602.05638">PDF</a><a href="https://surgmotion.cares-copilot.com">Project</a></p>
   </div>
 </div>
+</div>
+
+<div id="pub-all" class="pub-view" data-view="all" hidden>
+<h3 class="year-title">2026</h3>
+<ul class="all-pub-list">
+  <li class="all-pub-item">
+    <div class="all-pub-title">Bridging Vision and Language for Robust Context-Aware Surgical Point Tracking: The VL-SurgPT Dataset and Benchmark</div>
+    <div class="paper-authors">Rulin Zhou*, Wenlong He*, <strong class="me">An Wang*</strong>, Jianhang Zhang, Xuanhui Zeng, Xi Zhang, Chaowei Zhu, Haijun Hu†, Hongliang Ren†</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">AAAI 2026 <span class="venue-badge venue-badge-oral">Oral</span></span><span class="paper-links"><a href="https://arxiv.org/abs/2511.12026">arXiv</a><a href="https://lofrienger.github.io/renlab-project-homepages/VL-SurgPT-AAAI/">Project</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">Endo-TTAP: Robust Endoscopic Tissue Tracking via Multi-Facet Guided Attention and Hybrid Flow-Point Supervision</div>
+    <div class="paper-authors">Rulin Zhou*, Wenlong He*, <strong class="me">An Wang*</strong>, Qiqi Yao, Haijun Hu, Jiankun Wang, Xi Zhang, Hongliang Ren†</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">IEEE Transactions on Medical Imaging (IEEE TMI), 2026 <span class="venue-badge">IF: 12.4</span></span><span class="paper-links"><a href="https://arxiv.org/abs/2503.22394">arXiv</a><a href="https://lofrienger.github.io/renlab-project-homepages/Endo_TTAP/">Project</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">EndoControlMag: Robust Endoscopic Vascular Motion Magnification with Periodic Reference Resetting and Hierarchical Tissue-Aware Dual-Mask Control</div>
+    <div class="paper-authors"><strong class="me">An Wang*</strong>, Rulin Zhou*, Mengya Xu*, Yiru Ye, Longfei Gou, Yiting Chang, Hao Chen, Chwee Ming Lim, Jiankun Wang, Hongliang Ren†</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">Advanced Engineering Informatics (AdvEI), 2026 <span class="venue-badge">IF: 11.5</span></span><span class="paper-links"><a href="https://arxiv.org/abs/2507.15292v4">arXiv</a><a href="https://lofrienger.github.io/renlab-project-homepages/EndoControlMag/">Project</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">SurgAtt-Tracker: Online Surgical Attention Tracking via Temporal Proposal Reranking and Motion-Aware Refinement</div>
+    <div class="paper-authors">Rulin Zhou*, Guankun Wang*, <strong class="me">An Wang*</strong>, Yujie Ma, L. Ouyang, Beilei Cui, J. Li, Chaowei Zhu, M. Li, et al.</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">Preprint, 2026</span><span class="paper-links"><a href="https://arxiv.org/abs/2602.20636">arXiv</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">Generative World Simulation with DAO and JING</div>
+    <div class="paper-authors">XGEN Team</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">Technical Report, 2026</span><span class="paper-links"><a href="https://arxiv.org/abs/2610.19726">arXiv</a><a href="https://xgenlabs.ai/research/generative-world-simulation">Project</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">Dual Exam: Controlled Evaluation of Multimodal Agents and World Models</div>
+    <div class="paper-authors">XGEN Team</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">Technical Report, 2026</span><span class="paper-links"><a href="https://arxiv.org/abs/2610.31066">arXiv</a><a href="https://xgenlabs.ai/research/dual-exam/">Project</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">SurgMotion (UniSurg): A Video-Native Foundation Model for Universal Understanding of Surgical Videos</div>
+    <div class="paper-authors">Jinlin Wu, Felix Holm, Chuxi Chen, <strong class="me">An Wang</strong>, Yaxin Hu, Xiaofan Ye, Zelin Zang, Miao Xu, Lihua Zhou, Huarui Wu, Huai Liao, Danny T. M. Chan, Ming Feng, Wai S. Poon, Hongliang Ren, Dong Yi, Nassir Navab, Gaofeng Meng, Jiebo Luo, Hongbin Liu, Zhen Lei</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">Preprint, 2026</span><span class="paper-links"><a href="https://arxiv.org/abs/2602.05638">arXiv</a><a href="https://surgmotion.cares-copilot.com">Project</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">SAM 2 in Robotic Surgery: An Empirical Evaluation for Robustness and Generalization in Surgical Video Segmentation</div>
+    <div class="paper-authors">J. Yu, <strong class="me">An Wang</strong>, W. Dong, Mengya Xu, Mobarakol Islam, J. Wang, Long Bai, Hongliang Ren</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">MICCAI Workshop on Efficient Medical Artificial Intelligence, 2026</span><span class="paper-links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=NYWnE6QAAAAJ&amp;pagesize=100&amp;citation_for_view=NYWnE6QAAAAJ:UebtZRa9Y70C">Scholar</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">SegSTRONG-C: Segmenting Surgical Tools Robustly On Non-adversarial Generated “Corruptions”–An EndoVis’ 24 Challenge</div>
+    <div class="paper-authors">H Ding, Y Zhang, T Lu, R Liang, H Shu, L Seenivasan, Y Long, Q Dou, ...</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">IEEE Transactions on Medical Imaging (IEEE TMI), 2026</span><span class="paper-links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=NYWnE6QAAAAJ&amp;pagesize=100&amp;citation_for_view=NYWnE6QAAAAJ:M3ejUd6NZC8C">Scholar</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">Comparative validation of surgical phase recognition, instrument keypoint estimation, and instrument instance segmentation in endoscopy: Results of the PhaKIR 2024 challenge</div>
+    <div class="paper-authors">T Rueckert, D Rauber, R Maerkl, L Klausmann, SR Yildiran, M Gutbrod, ...</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">Medical Image Analysis (MedIA), 2026</span><span class="paper-links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=NYWnE6QAAAAJ&amp;pagesize=100&amp;citation_for_view=NYWnE6QAAAAJ:hC7cP41nSMkC">Scholar</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">SurgLAT: Surgical Latent Attention Tracking for Depth-Aware Robotic Laparoscope Control</div>
+    <div class="paper-authors">Rulin Zhou, Qiujie Song, Yujie Ma, <strong class="me">An Wang</strong>, Wanhao Liu, Guoheng Ma, Y. Wang, Guankun Wang, X. Diao, et al.</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">Preprint, 2026</span><span class="paper-links"><a href="https://arxiv.org/abs/2608.07876">arXiv</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">KineState-SWAM: A Surgical World Action Model with Explicit Kinematics and Causal Interaction Dynamics</div>
+    <div class="paper-authors">Rulin Zhou, Yujie Ma, Rui Tang, Qiujie Song, Wanhao Liu, Guoheng Ma, Liangjing Shao, <strong class="me">An Wang</strong>, Hongliang Ren</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">Preprint, 2026</span><span class="paper-links"><a href="https://arxiv.org/abs/2611.28871">arXiv</a></span></div>
+  </li>
+</ul>
+<h3 class="year-title">2025</h3>
+<ul class="all-pub-list">
+  <li class="all-pub-item">
+    <div class="all-pub-title">PedSemiSeg: Pedagogy-Inspired Semi-Supervised Polyp Segmentation</div>
+    <div class="paper-authors"><strong class="me">An Wang</strong>, Haoyu Ma, Long Bai, Yanan Wu, Mengya Xu, Yang Zhang, Mobarakol Islam, Hongliang Ren†</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">Computerized Medical Imaging and Graphics (CMIG), 2025 <span class="venue-badge">IF: 5.5</span></span><span class="paper-links"><a href="https://doi.org/10.1016/j.compmedimag.2025.102591">Paper</a><a href="https://github.com/lofrienger/PedSemiSeg">Code</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">BleedOrigin: Dynamic Bleeding Source Localization in Endoscopic Submucosal Dissection via Dual-Stage Detection and Tracking</div>
+    <div class="paper-authors">Mengya Xu*, Rulin Zhou*, <strong class="me">An Wang*</strong>, Chaoyang Lyu, Zhen Li, Ning Zhong, Hongliang Ren</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">Preprint, 2025</span><span class="paper-links"><a href="https://arxiv.org/abs/2507.15094">arXiv</a><a href="https://lofrienger.github.io/renlab-project-homepages/ESD_BleedOrigin/">Project</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">Surgical-VQLA++: Adversarial Contrastive Learning for Calibrated Robust Visual Question-Localized Answering in Robotic Surgery</div>
+    <div class="paper-authors">L Bai, G Wang, M Islam, L Seenivasan, <strong class="me">A Wang</strong>, H Ren</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">Information Fusion, 2025</span><span class="paper-links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=NYWnE6QAAAAJ&amp;pagesize=100&amp;citation_for_view=NYWnE6QAAAAJ:Se3iqnhoufwC">Scholar</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">Point Tracking in Surgery--The 2024 Surgical Tattoos in Infrared (STIR) Challenge</div>
+    <div class="paper-authors">A Schmidt, MA Karaoglu, S Sinha, M Jang, HG Ha, K Jung, K Gu, I Ullah, ...</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">arXiv preprint arXiv:2503.24306</span><span class="paper-links"><a href="https://arxiv.org/abs/2503.24306">arXiv</a><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=NYWnE6QAAAAJ&amp;pagesize=100&amp;citation_for_view=NYWnE6QAAAAJ:_kc_bZDykSQC">Scholar</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">Learning to Efficiently Adapt Foundation Models for Self-Supervised Endoscopic 3D Scene Reconstruction from Any Cameras</div>
+    <div class="paper-authors">B Cui, L Bai, M Islam, <strong class="me">A Wang</strong>, Z Ma, Y Huang, F Li, Z Chen, Z Jiang, ...</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">arXiv preprint arXiv:2503.15917</span><span class="paper-links"><a href="https://arxiv.org/abs/2503.15917">arXiv</a><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=NYWnE6QAAAAJ&amp;pagesize=100&amp;citation_for_view=NYWnE6QAAAAJ:YOwf2qJgpHMC">Scholar</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">ETSM: Automating Dissection Trajectory Suggestion and Confidence Map-Based Safety Margin Prediction for Robot-assisted Endoscopic Submucosal Dissection</div>
+    <div class="paper-authors">M Xu, W Mo, G Wang, H Gao, <strong class="me">A Wang</strong>, L Bai, C Lyu, X Yang, Z Li, H Ren</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">IEEE ICRA 2025</span><span class="paper-links"><a href="https://arxiv.org/abs/2411.18884">arXiv</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">PDZSeg: Adapting the Foundation Model for Dissection Zone Segmentation with Visual Prompts in Robot-assisted Endoscopic Submucosal Dissection</div>
+    <div class="paper-authors">M Xu, W Mo, G Wang, H Gao, <strong class="me">A Wang</strong>, Z Li, X Yang, H Ren</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">IPCAI 2025 (IJCARS)</span><span class="paper-links"><a href="https://doi.org/10.1007/s11548-025-03437-7">Paper</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">Automatic Virtual‐to‐real Calibration and Dynamic Registration of Deformable Tissue for Endoscopic Submucosal Dissection</div>
+    <div class="paper-authors">Y Wang, H Gao, <strong class="me">A Wang</strong>, H Ren</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">Advanced Intelligent Systems 7 (8), 2400845</span><span class="paper-links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=NYWnE6QAAAAJ&amp;pagesize=100&amp;citation_for_view=NYWnE6QAAAAJ:qxL8FJ1GzNcC">Scholar</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">Geo-RepNet: Geometry-Aware Representation Learning for Surgical Phase Recognition in Endoscopic Submucosal Dissection</div>
+    <div class="paper-authors">R Tang, H Yin, G Wang, L Bai, <strong class="me">A Wang</strong>, H Gao, J Wang, H Ren</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">IEEE International Conference on Information and Automation (ICIA)</span><span class="paper-links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=NYWnE6QAAAAJ&amp;pagesize=100&amp;citation_for_view=NYWnE6QAAAAJ:mVmsd5A6BfQC">Scholar</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">A Comparative Study of Generative and Diffusion Models for Specular Reflection Removal in Endoscopic Videos</div>
+    <div class="paper-authors">Y Cai, <strong class="me">A Wang</strong>, R Zhou, L Bai, J Lai, H Ren</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">IEEE International Conference on Information and Automation (ICIA)</span><span class="paper-links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=NYWnE6QAAAAJ&amp;pagesize=100&amp;citation_for_view=NYWnE6QAAAAJ:L8Ckcad2t8MC">Scholar</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">A Modular Vision-Language-Action Framework for Autonomous Pressure Ulcer Care</div>
+    <div class="paper-authors">T Wang, <strong class="me">A Wang</strong>, Y Ma, J Lai, H Ren</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">IEEE International Conference on Cyborg and Bionic Systems (CBS)</span><span class="paper-links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=NYWnE6QAAAAJ&amp;pagesize=100&amp;citation_for_view=NYWnE6QAAAAJ:ZeXyd9-uunAC">Scholar</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">3D reconstruction of deformable tissues in robotic surgery</div>
+    <div class="paper-authors">M Xu, T Tang, Z Guo, <strong class="me">A Wang</strong>, B Cui, L Bai, H Ren</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">Handbook of Robotic Surgery, 81-88</span><span class="paper-links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=NYWnE6QAAAAJ&amp;pagesize=100&amp;citation_for_view=NYWnE6QAAAAJ:8k81kl-MbHgC">Scholar</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">EndoSMAP: A Semi-automatic Multimodal Annotation Software for Endoscopic Point Tracking</div>
+    <div class="paper-authors">W He, R Zhou, <strong class="me">A Wang</strong>, Y Ma, M Xu, X Zhang, X Zhong, H Ren</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">International Conference on Biomimetic Intelligence and Robotics (ICBIR) 271 …</span><span class="paper-links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=NYWnE6QAAAAJ&amp;pagesize=100&amp;citation_for_view=NYWnE6QAAAAJ:7PzlFSSx8tAC">Scholar</a></span></div>
+  </li>
+</ul>
+<h3 class="year-title">2024</h3>
+<ul class="all-pub-list">
+  <li class="all-pub-item">
+    <div class="all-pub-title">Benchmarking Robustness of Endoscopic Depth Estimation with Synthetically Corrupted Data</div>
+    <div class="paper-authors"><strong class="me">An Wang</strong>, Haochen Yin, Beilei Cui, Mengya Xu, Hongliang Ren†</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">MICCAI 2024 SASHIMI Workshop</span><span class="paper-links"><a href="https://arxiv.org/abs/2409.16063">arXiv</a><a href="https://link.springer.com/chapter/10.1007/978-3-031-73281-2_5">Springer</a><a href="https://github.com/lofrienger/EndoDepthBenchmark">Code</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">Web-Based Augmented Reality with Auto-Scaling and Real-Time Head Tracking towards Markerless Neurointerventional Preoperative Planning</div>
+    <div class="paper-authors">H. Ho*, Y. Wang*, <strong class="me">An Wang*</strong>, Long Bai, Hongliang Ren</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">IEEE ROBIO 2024</span><span class="paper-links"><a href="https://arxiv.org/abs/2411.02410">arXiv</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">EndoDAC: Efficient Adapting Foundation Model for Self-Supervised Depth Estimation from Any Endoscopic Camera</div>
+    <div class="paper-authors">B Cui, M Islam, L Bai, <strong class="me">A Wang</strong>, H Ren</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">MICCAI 2024</span><span class="paper-links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=NYWnE6QAAAAJ&amp;pagesize=100&amp;citation_for_view=NYWnE6QAAAAJ:roLk4NBRz8UC">Scholar</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">A Review of 3D Reconstruction Techniques for Deformable Tissues in Robotic Surgery</div>
+    <div class="paper-authors">M Xu, Z Guo, <strong class="me">A Wang</strong>, L Bai, H Ren</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">MICCAI 2024 EARTH Workshop</span><span class="paper-links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=NYWnE6QAAAAJ&amp;pagesize=100&amp;citation_for_view=NYWnE6QAAAAJ:hqOjcs7Dif8C">Scholar</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">An efficient MLP-based point-guided segmentation network for ore images with ambiguous boundary</div>
+    <div class="paper-authors">G Sun, Y Peng, L Cheng, M Xu, <strong class="me">A Wang</strong>, B Wu, H Ren, Y Zhang</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">IEEE Transactions on Industrial Informatics 20 (7), 9152-9162</span><span class="paper-links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=NYWnE6QAAAAJ&amp;pagesize=100&amp;citation_for_view=NYWnE6QAAAAJ:LkGwnXOMwfcC">Scholar</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">OSSAR: Towards Open-Set Surgical Activity Recognition in Robot-assisted Surgery</div>
+    <div class="paper-authors">L Bai, G Wang, J Wang, X Yang, H Gao, X Liang, <strong class="me">A Wang</strong>, M Islam, H Ren</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">IEEE ICRA 2024</span><span class="paper-links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=NYWnE6QAAAAJ&amp;pagesize=100&amp;citation_for_view=NYWnE6QAAAAJ:_FxGoFyzp5QC">Scholar</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">Adapting sam for surgical instrument tracking and segmentation in endoscopic submucosal dissection videos</div>
+    <div class="paper-authors">J Yu, L Bai, G Wang, <strong class="me">A Wang</strong>, X Yang, H Gao, H Ren</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">arXiv preprint arXiv:2404.10640</span><span class="paper-links"><a href="https://arxiv.org/abs/2404.10640">arXiv</a><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=NYWnE6QAAAAJ&amp;pagesize=100&amp;citation_for_view=NYWnE6QAAAAJ:hFOr9nPyWt4C">Scholar</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">Spatial-wise dynamic distillation for MLP-like efficient visual fault detection of freight trains</div>
+    <div class="paper-authors">Y Zhang, H Pan, M Li, <strong class="me">A Wang</strong>, Y Zhou, H Ren</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">IEEE Transactions on Industrial Electronics 71 (10), 13168-13177</span><span class="paper-links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=NYWnE6QAAAAJ&amp;pagesize=100&amp;citation_for_view=NYWnE6QAAAAJ:WF5omc3nYNoC">Scholar</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">SR-TGAN: Smoke Removal with Temporal Generative Adversarial Models in Robot-assisted Surgery</div>
+    <div class="paper-authors">M Xu, <strong class="me">A Wang</strong>, H Ren, O Raza</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">IEEE-EMBS International Conference on Biomedical and Health Informatics</span><span class="paper-links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=NYWnE6QAAAAJ&amp;pagesize=100&amp;citation_for_view=NYWnE6QAAAAJ:MXK_kJrjxJIC">Scholar</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">DAUA-Plane: Depth Anything with Uncertainty Map and Attention-Based Plane Reconstruction of Surgical Scenes</div>
+    <div class="paper-authors">M Xu, Z Guo, <strong class="me">A Wang</strong>, H Ren</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">ICBIR 2024 (Procedia Computer Science)</span><span class="paper-links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=NYWnE6QAAAAJ&amp;pagesize=100&amp;citation_for_view=NYWnE6QAAAAJ:ULOm3_A8WrAC">Scholar</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">Lightweight handheld detachable compliant robotic laryngoscope with lightweight intelligent visual guidance</div>
+    <div class="paper-authors">T Zhang, S Kadir, H Geng, H Pan, <strong class="me">A Wang</strong>, J Lai, H Ren</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">2024 IEEE International Conference on Robotics and Biomimetics (ROBIO), 1978 …</span><span class="paper-links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=NYWnE6QAAAAJ&amp;pagesize=100&amp;citation_for_view=NYWnE6QAAAAJ:4DMP91E08xMC">Scholar</a></span></div>
+  </li>
+</ul>
+<h3 class="year-title">2023</h3>
+<ul class="all-pub-list">
+  <li class="all-pub-item">
+    <div class="all-pub-title">S<sup>2</sup>ME: Spatial-Spectral Mutual Teaching and Ensemble Learning for Scribble-Supervised Polyp Segmentation</div>
+    <div class="paper-authors"><strong class="me">An Wang</strong>, Mengya Xu, Yang Zhang, Mobarakol Islam, Hongliang Ren†</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">MICCAI 2023 <span class="venue-badge venue-badge-oral">Early Accept · Top 14%</span></span><span class="paper-links"><a href="https://arxiv.org/abs/2306.00451">arXiv</a><a href="https://github.com/lofrienger/S2ME">Code</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">Curriculum-Based Augmented Fourier Domain Adaptation for Robust Medical Image Segmentation</div>
+    <div class="paper-authors"><strong class="me">An Wang*</strong>, Mobarakol Islam*, Mengya Xu*, Hongliang Ren†</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">IEEE Transactions on Automation Science and Engineering (IEEE T-ASE), 2023 <span class="venue-badge">IF: 7.9</span></span><span class="paper-links"><a href="https://arxiv.org/abs/2306.03511">arXiv</a><a href="https://ieeexplore.ieee.org/document/10190316">IEEE</a><a href="https://github.com/lofrienger/Curri-AFDA">Code</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">Generalizing Surgical Instruments Segmentation to Unseen Domains with One-to-Many Synthesis</div>
+    <div class="paper-authors"><strong class="me">An Wang*</strong>, Mobarakol Islam*, Mengya Xu, Hongliang Ren†</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">IEEE/RSJ IROS 2023</span><span class="paper-links"><a href="https://arxiv.org/abs/2306.16285">arXiv</a><a href="https://github.com/lofrienger/OneToMany_ToolSynSeg">Code</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">SAM Meets Robotic Surgery: An Empirical Study on Generalization, Robustness and Adaptation</div>
+    <div class="paper-authors"><strong class="me">An Wang*</strong>, Mobarakol Islam*, Mengya Xu, Yang Zhang, Hongliang Ren†</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">MICCAI 2023 MedAGI Workshop <span class="venue-badge venue-badge-oral">Oral</span></span><span class="paper-links"><a href="https://arxiv.org/abs/2308.07156">arXiv</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">Sar-rarp50: Segmentation of surgical instrumentation and action recognition on robot-assisted radical prostatectomy challenge</div>
+    <div class="paper-authors">D Psychogyios, E Colleoni, B Van Amsterdam, CY Li, SY Huang, Y Li, ...</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">arXiv preprint arXiv:2401.00496</span><span class="paper-links"><a href="https://arxiv.org/abs/2401.00496">arXiv</a><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=NYWnE6QAAAAJ&amp;pagesize=100&amp;citation_for_view=NYWnE6QAAAAJ:ufrVoPGSRksC">Scholar</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">LLCaps: Learning to Illuminate Low-Light Capsule Endoscopy with Curved Wavelet Attention and Reverse Diffusion</div>
+    <div class="paper-authors">L Bai, T Chen, Y Wu, <strong class="me">A Wang</strong>, M Islam, H Ren</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">MICCAI 2023</span><span class="paper-links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=NYWnE6QAAAAJ&amp;pagesize=100&amp;citation_for_view=NYWnE6QAAAAJ:IjCSPb-OGe4C">Scholar</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">Surgical Tool Classification and Localization: Results and Methods from the MICCAI 2022 SurgToolLoc Challenge</div>
+    <div class="paper-authors">A. Zia, M. Loizou, ..., <strong class="me">An Wang</strong>, et al.</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">arXiv:2305.07152 (Challenge Report), 2023</span><span class="paper-links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=NYWnE6QAAAAJ&amp;pagesize=100&amp;citation_for_view=NYWnE6QAAAAJ:d1gkVwhDpl0C">Scholar</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">Rectifying Noisy Labels with Sequential Prior: Multi-Scale Temporal Feature Affinity Learning for Robust Video Segmentation</div>
+    <div class="paper-authors">B Cui, M Zhang, M Xu, <strong class="me">A Wang</strong>, W Yuan, H Ren</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">MICCAI 2023</span><span class="paper-links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=NYWnE6QAAAAJ&amp;pagesize=100&amp;citation_for_view=NYWnE6QAAAAJ:UeHWp8X0CEIC">Scholar</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">Semi-supervised Learning for Segmentation of Bleeding Regions in Video Capsule Endoscopy</div>
+    <div class="paper-authors">H Li, Y Wu, L Bai, <strong class="me">A Wang</strong>, T Chen, H Ren</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">2023 International Conference on Biomimetic Intelligence and Robotics (ICBIR)</span><span class="paper-links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=NYWnE6QAAAAJ&amp;pagesize=100&amp;citation_for_view=NYWnE6QAAAAJ:Y0pCki6q_DkC">Scholar</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">Intuitive Surgical SurgToolLoc Challenge Results: 2022-2023</div>
+    <div class="paper-authors">A Zia, M Berniker, RG Nespolo, C Perreault, K Bhattacharyya, X Liu, ...</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">arXiv preprint arXiv:2305.07152</span><span class="paper-links"><a href="https://arxiv.org/abs/2305.07152">arXiv</a><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=NYWnE6QAAAAJ&amp;pagesize=100&amp;citation_for_view=NYWnE6QAAAAJ:dhFuZR0502QC">Scholar</a></span></div>
+  </li>
+  <li class="all-pub-item">
+    <div class="all-pub-title">Landmark Detection using Transformer Toward Robot-assisted Nasal Airway Intubation</div>
+    <div class="paper-authors">T Liu, H Li, L Bai, Y Wu, <strong class="me">A Wang</strong>, M Islam, H Ren</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">2023 International Conference on Biomimetic Intelligence and Robotics (ICBIR)</span><span class="paper-links"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=NYWnE6QAAAAJ&amp;pagesize=100&amp;citation_for_view=NYWnE6QAAAAJ:Tyk-4Ss8FVUC">Scholar</a></span></div>
+  </li>
+</ul>
+<h3 class="year-title">2022</h3>
+<ul class="all-pub-list">
+  <li class="all-pub-item">
+    <div class="all-pub-title">Rethinking Surgical Instrument Segmentation: A Background Image Can Be All You Need</div>
+    <div class="paper-authors"><strong class="me">An Wang*</strong>, Mobarakol Islam*, Mengya Xu, Hongliang Ren†</div>
+    <div class="all-pub-meta"><span class="all-pub-venue">MICCAI 2022</span><span class="paper-links"><a href="https://arxiv.org/abs/2206.11804">arXiv</a><a href="https://link.springer.com/chapter/10.1007/978-3-031-16449-1_34">Springer</a><a href="https://github.com/lofrienger/Single_SurgicalScene_For_Segmentation">Code</a></span></div>
+  </li>
+</ul>
 </div>
 </section>
 
