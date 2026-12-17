@@ -6,8 +6,8 @@
   <meta name="description" content="An Wang's research homepage">
   <title>An Wang</title>
   <link rel="icon" type="image/png" sizes="64x64" href="images/an-wang-favicon.png">
-  <link rel="stylesheet" href="assets/css/homepage.css?v=20261217f">
-  <script src="assets/js/homepage.js?v=20261217a" defer></script>
+  <link rel="stylesheet" href="assets/css/homepage.css?v=20261218a">
+  <script src="assets/js/homepage.js?v=20261218a" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -38,6 +38,101 @@
 <div class="section-head"><h2 id="biography-heading">Biography</h2></div>
 <p>I earned my PhD from <a href="https://www.cuhk.edu.hk/">The Chinese University of Hong Kong</a> in November 2026, advised by <a href="https://scholar.google.com/citations?user=rcF7N44AAAAJ&amp;hl=en">Prof. Hongliang Ren</a> and <a href="https://samlai.me/">Prof. Jiewen Lai</a>. I received my BEng from <a href="https://www.suda.edu.cn/">Soochow University</a> in 2018 and my MSc from the <a href="https://www.nus.edu.sg/">National University of Singapore</a> in 2019, where I worked with <a href="https://www.ece.nus.edu.sg/stfpage/elelc/bio.html">Prof. Chengkuo Lee</a> and <a href="https://scholar.google.com/citations?user=wwIAQ_4AAAAJ&amp;hl=en">Dr. Hao Wang</a>. I then spent two years as a software engineer in Singapore.</p>
 <p>I work on <strong>visual and multimodal intelligence</strong>, studying the closed loop of <strong>data design, model adaptation, and rigorous evaluation</strong>. Rooted in <strong>2D/3D computer vision</strong> and <strong>surgical video understanding</strong>, my recent work focuses on training and evaluating <strong>video foundation models</strong> and <strong>interactive world models</strong>, with the goal of building <strong>agentic, self-improving systems</strong> grounded in physical reality.</p>
+<figure class="research-overview" aria-label="Research overview diagram">
+  <div class="research-overview-scroll">
+    <svg viewBox="0 0 884 252" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Closed loop of Data Design and Curation, Model Training and Adaptation, and Evaluation and Benchmarking toward Agentic, Self-Improving Systems">
+      <defs>
+        <marker id="ro-arr-a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.2" markerHeight="6.2" orient="auto-start-reverse">
+          <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--accent)"/>
+        </marker>
+        <marker id="ro-arr-m" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+          <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="var(--muted)"/>
+        </marker>
+      </defs>
+
+      <text x="12" y="15" font-size="10.5" font-weight="650" letter-spacing="0.06em" fill="var(--muted)">RESEARCH OVERVIEW</text>
+
+      <!-- Card 1: Data Design & Curation -->
+      <g>
+        <rect x="12" y="26" width="266" height="104" rx="10" fill="var(--panel)" stroke="var(--rule)" stroke-width="1.2"/>
+        <text x="26" y="48" font-size="13.5" font-weight="700" fill="var(--ink)">Data Design &amp; Curation</text>
+        <line x1="26" y1="57" x2="264" y2="57" stroke="var(--rule)" stroke-width="0.9"/>
+
+        <circle cx="30" cy="74" r="2" fill="var(--accent)"/>
+        <text x="39" y="78" font-size="11.2" fill="var(--body)">Synthetic &amp; weak labels <tspan class="ro-cite">[<a class="ro-cite-link" href="#pub-1" data-pub="1">1</a>, <a class="ro-cite-link" href="#pub-10" data-pub="10">10</a>, <a class="ro-cite-link" href="#pub-12" data-pub="12">12</a>]</tspan></text>
+
+        <circle cx="30" cy="94" r="2" fill="var(--accent)"/>
+        <text x="39" y="98" font-size="11.2" fill="var(--body)">Multimodal annotation <tspan class="ro-cite">[<a class="ro-cite-link" href="#pub-24" data-pub="24">24</a>, <a class="ro-cite-link" href="#pub-48" data-pub="48">48</a>, <a class="ro-cite-link" href="#pub-49" data-pub="49">49</a>]</tspan></text>
+
+        <circle cx="30" cy="114" r="2" fill="var(--accent)"/>
+        <text x="39" y="118" font-size="11.2" fill="var(--body)">Video &amp; world-model data <tspan class="ro-cite">[<a class="ro-cite-link" href="#pub-41" data-pub="41">41</a>, <a class="ro-cite-link" href="#pub-43" data-pub="43">43</a>]</tspan></text>
+      </g>
+
+      <line x1="280" y1="78" x2="305" y2="78" stroke="var(--accent)" stroke-width="1.65" marker-end="url(#ro-arr-a)"/>
+
+      <!-- Card 2: Model Training & Adaptation -->
+      <g>
+        <rect x="309" y="26" width="266" height="104" rx="10" fill="var(--panel)" stroke="var(--rule)" stroke-width="1.2"/>
+        <text x="323" y="48" font-size="13.5" font-weight="700" fill="var(--ink)">Model Training &amp; Adaptation</text>
+        <line x1="323" y1="57" x2="561" y2="57" stroke="var(--rule)" stroke-width="0.9"/>
+
+        <circle cx="327" cy="74" r="2" fill="var(--accent)"/>
+        <text x="336" y="78" font-size="11.2" fill="var(--body)">Adaptation &amp; semi-supervision <tspan class="ro-cite">[<a class="ro-cite-link" href="#pub-11" data-pub="11">11</a>, <a class="ro-cite-link" href="#pub-36" data-pub="36">36</a>]</tspan></text>
+
+        <circle cx="327" cy="94" r="2" fill="var(--accent)"/>
+        <text x="336" y="98" font-size="11.2" fill="var(--body)">Depth, motion &amp; tracking <tspan class="ro-cite">[<a class="ro-cite-link" href="#pub-41" data-pub="41">41</a>, <a class="ro-cite-link" href="#pub-46" data-pub="46">46</a>, <a class="ro-cite-link" href="#pub-47" data-pub="47">47</a>]</tspan></text>
+
+        <circle cx="327" cy="114" r="2" fill="var(--accent)"/>
+        <text x="336" y="118" font-size="11.2" fill="var(--body)">MLLM &amp; world models <tspan class="ro-cite">[<a class="ro-cite-link" href="#pub-43" data-pub="43">43</a>, <a class="ro-cite-link" href="#pub-44" data-pub="44">44</a>, <a class="ro-cite-link" href="#pub-49" data-pub="49">49</a>]</tspan></text>
+      </g>
+
+      <line x1="577" y1="78" x2="602" y2="78" stroke="var(--accent)" stroke-width="1.65" marker-end="url(#ro-arr-a)"/>
+
+      <!-- Card 3: Evaluation & Benchmarking -->
+      <g>
+        <rect x="606" y="26" width="266" height="104" rx="10" fill="var(--panel)" stroke="var(--rule)" stroke-width="1.2"/>
+        <text x="620" y="48" font-size="13.5" font-weight="700" fill="var(--ink)">Evaluation &amp; Benchmarking</text>
+        <line x1="620" y1="57" x2="858" y2="57" stroke="var(--rule)" stroke-width="0.9"/>
+
+        <circle cx="624" cy="74" r="2" fill="var(--accent)"/>
+        <text x="633" y="78" font-size="11.2" fill="var(--body)">Corruption robustness <tspan class="ro-cite">[<a class="ro-cite-link" href="#pub-9" data-pub="9">9</a>, <a class="ro-cite-link" href="#pub-23" data-pub="23">23</a>, <a class="ro-cite-link" href="#pub-40" data-pub="40">40</a>]</tspan></text>
+
+        <circle cx="624" cy="94" r="2" fill="var(--accent)"/>
+        <text x="633" y="98" font-size="11.2" fill="var(--body)">Vision-language <tspan class="ro-cite">[<a class="ro-cite-link" href="#pub-34" data-pub="34">34</a>, <a class="ro-cite-link" href="#pub-48" data-pub="48">48</a>, <a class="ro-cite-link" href="#pub-49" data-pub="49">49</a>]</tspan></text>
+
+        <circle cx="624" cy="114" r="2" fill="var(--accent)"/>
+        <text x="633" y="118" font-size="11.2" fill="var(--body)">Agent &amp; world-model evaluation <tspan class="ro-cite">[<a class="ro-cite-link" href="#pub-42" data-pub="42">42</a>]</tspan></text>
+      </g>
+
+      <!-- Closed-loop return arrows -->
+      <path d="M 739 130 L 739 149 Q 739 158 730 158 L 154 158 Q 145 158 145 149 L 145 134" fill="none" stroke="var(--accent)" stroke-width="1.65" marker-end="url(#ro-arr-a)"/>
+      <line x1="442" y1="158" x2="442" y2="134" stroke="var(--accent)" stroke-width="1.65" marker-end="url(#ro-arr-a)"/>
+
+      <text x="442" y="178" font-size="11.5" font-weight="600" text-anchor="middle" fill="var(--accent)">Toward Agentic, Self-Improving Systems</text>
+
+      <!-- Bottom uniform Domains strip -->
+      <line x1="12" y1="194" x2="872" y2="194" stroke="var(--rule)" stroke-width="1" stroke-dasharray="3 3"/>
+
+      <text x="12" y="227" font-size="10.5" font-weight="650" letter-spacing="0.06em" fill="var(--muted)">DOMAINS</text>
+
+      <rect x="88" y="207" width="238" height="32" rx="8" fill="var(--soft)" opacity="0.72"/>
+      <rect x="88" y="207" width="238" height="32" rx="8" fill="none" stroke="var(--rule)" stroke-width="1"/>
+      <text x="207" y="227" font-size="11.8" font-weight="600" text-anchor="middle" fill="var(--ink)">Surgical Vision &amp; Multimodal AI</text>
+
+      <line x1="331" y1="223" x2="357" y2="223" stroke="var(--muted)" stroke-width="1.35" marker-end="url(#ro-arr-m)"/>
+
+      <rect x="363" y="207" width="236" height="32" rx="8" fill="var(--soft)" opacity="0.72"/>
+      <rect x="363" y="207" width="236" height="32" rx="8" fill="none" stroke="var(--rule)" stroke-width="1"/>
+      <text x="481" y="227" font-size="11.8" font-weight="600" text-anchor="middle" fill="var(--ink)">Video Foundation Models</text>
+
+      <line x1="604" y1="223" x2="630" y2="223" stroke="var(--muted)" stroke-width="1.35" marker-end="url(#ro-arr-m)"/>
+
+      <rect x="636" y="207" width="236" height="32" rx="8" fill="var(--soft)" opacity="0.72"/>
+      <rect x="636" y="207" width="236" height="32" rx="8" fill="none" stroke="var(--rule)" stroke-width="1"/>
+      <text x="754" y="227" font-size="11.8" font-weight="600" text-anchor="middle" fill="var(--ink)">Interactive World Models</text>
+    </svg>
+  </div>
+</figure>
 <p class="open-note">I am currently exploring opportunities in both academia and industry. Feel free to reach out via email.</p>
 </section>
 
