@@ -59,3 +59,50 @@ for (const link of document.querySelectorAll(".ro-cite-link[data-pub]")) {
 }
 
 applyFilter("selected");
+
+const lightbox = document.getElementById("lightbox");
+const lightboxImg = document.getElementById("lightbox-img");
+const lightboxCaption = document.getElementById("lightbox-caption");
+const lightboxClose = lightbox?.querySelector(".lightbox-close");
+let lastFocusedEl = null;
+
+function openLightbox(img) {
+  if (!lightbox || !lightboxImg) return;
+  lastFocusedEl = document.activeElement;
+  const title = img.closest(".paper-box")?.querySelector("h4")?.textContent?.trim() || img.alt || "";
+  lightboxImg.src = img.currentSrc || img.src;
+  lightboxImg.alt = img.alt || title;
+  if (lightboxCaption) lightboxCaption.textContent = title;
+  lightbox.hidden = false;
+  document.body.style.overflow = "hidden";
+  lightboxClose?.focus();
+}
+
+function closeLightbox() {
+  if (!lightbox || lightbox.hidden) return;
+  lightbox.hidden = true;
+  document.body.style.overflow = "";
+  if (lightboxImg) lightboxImg.src = "";
+  if (lastFocusedEl instanceof HTMLElement) lastFocusedEl.focus();
+}
+
+for (const img of document.querySelectorAll(".paper-box-image img")) {
+  img.tabIndex = 0;
+  img.setAttribute("role", "button");
+  img.setAttribute("title", "Click to zoom");
+  img.addEventListener("click", () => openLightbox(img));
+  img.addEventListener("keydown", (event) => {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      openLightbox(img);
+    }
+  });
+}
+
+lightboxClose?.addEventListener("click", closeLightbox);
+lightbox?.addEventListener("click", (event) => {
+  if (event.target === lightbox) closeLightbox();
+});
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") closeLightbox();
+});
