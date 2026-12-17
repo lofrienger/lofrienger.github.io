@@ -29,4 +29,9 @@ for (const button of filters) {
   button.addEventListener("click", () => applyFilter(button.dataset.filter));
 }
 
+const allPubItems = [...document.querySelectorAll("#pub-all .all-pub-item")];
+allPubItems.forEach((item, index) => {
+  item.dataset.num = String(allPubItems.length - index);
+});
+
 applyFilter("selected");
