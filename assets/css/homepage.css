@@ -36,9 +36,10 @@ nav a:hover {color:var(--accent)}
 .theme[aria-pressed=true], .filters button[aria-pressed=true] {color:var(--accent);background:var(--soft);border-color:var(--accent);font-weight:600}
 .hero {display:grid;grid-template-columns:minmax(0,1fr) 176px;gap:35px;align-items:center;padding:52px 0 32px;scroll-margin-top:70px}
 h1,h2 {color:var(--ink);font-weight:700;line-height:1.2}
-h1 {font-size:clamp(28px,4vw,38px);letter-spacing:-.025em;margin:0 0 10px}
-.affiliation {font-size:16.5px;font-weight:550;color:var(--ink);margin:0 0 16px}
-.aff-sep {color:var(--muted);font-weight:400;margin:0 5px}
+h1 {font-size:clamp(28px,4vw,38px);letter-spacing:-.025em;margin:0 0 16px}
+.degree {font-size:.55em;font-weight:500;color:var(--muted);letter-spacing:0}
+.contact-email {margin:12px 0 0;font-size:13.5px;color:var(--muted)}
+.contact-email code {font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;color:var(--body);background:none;padding:0}
 .research {color:var(--muted);margin:4px 0 18px;font-size:15px}
 .profile-links,.filters {display:flex;flex-wrap:wrap;gap:8px}
 .profile-links a {display:inline-flex;align-items:center;justify-content:center;width:104px;gap:6px;text-decoration:none;border:1px solid var(--rule);background:var(--panel);border-radius:999px;padding:4px 12px;font-size:13px;transition:background .15s,border-color .15s}
